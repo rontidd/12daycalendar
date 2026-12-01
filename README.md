@@ -13,7 +13,7 @@ Turn the knob to that weekday and the wheel underneath slides two small plaques
 into place, covering the fixed feast that the Sunday feast displaces. Set it
 once in Advent and it is right for the whole season. It works in any year.
 
-Ten printed parts (two optional extras besides), one thrust bearing and two screws.
+Nine printed parts (two optional extras besides), one thrust bearing and two screws.
 It fits a 180 mm bed. Nothing is molded into the plastic — every word and
 picture is on paper, held under a picture-frame top, so the labels are yours
 to replace. Print the inserts at 100% with scaling off, or they will not fit.
@@ -43,9 +43,9 @@ through the hanging tab: there is only one tab, so it never costs you both axes
 at once.
 
 **No supports anywhere.** The wheel's bearing recess bridges a 4 mm ring, and
-the frame's snap bumps and skirt bead have 45° faces. **Print the hub spacer
-flange down.** It used to be part of the wheel, standing on that bridge, and
-it popped off with barely a touch.
+the frame's snap bumps and skirt bead have 45° faces. The wheel and its hub
+are one part: the hub's Ø14 flange is solid with the wheel and filleted R1 at
+its edge.
 
 **The files are STEP, one per part.** Every current slicer opens STEP
 directly (PrusaSlicer, OrcaSlicer, Bambu Studio; Cura needs a plugin), and it is real geometry
@@ -58,11 +58,10 @@ rather than a mesh.
 | `base.step` | base | 172.0 × 165.0 × 12.6 mm | floor down |
 | `top_frame.step` | top frame — the picture frame over the paper, all windows | 173.4 × 167.8 × 5.4 mm | **face down**, skirt up |
 | `top_carrier.step` | top carrier — the flat disc the face paper is glued to | 158.3 × 158.3 × 1.0 mm | flat |
-| `wheel.step` | wheel | 152.0 × 152.0 × 2.4 mm | flat, **recess down** |
+| `wheel_hub.step` | wheel with its hub | 152.0 × 152.0 × 7.9 mm | flat, **recess down**, hub up |
 | `bezel_holy_family.step` | bezel over the Holy Family tab | 31.9 × 28.3 × 3.8 mm | **face down**, hooks up |
 | `bezel_epiphany.step` | bezel over the Epiphany tab | 23.6 × 23.9 × 3.8 mm | **face down**, hooks up |
 | `knob.step` | knob — fluted side, flat top for its paper label | 43.7 × 43.0 × 7.0 mm | **top face down** |
-| `hub_spacer.step` | hub spacer | 14.0 × 14.0 × 5.5 mm | **flange down** |
 | `detent_clip.step` | detent clip | 9.4 × 29.0 × 6.4 mm | flat |
 | `chicago_barrel.step` | Chicago barrel, plain M4 pilot the bolt taps — the axle | 11.0 × 11.0 × 11.6 mm | **head down, 100% infill** |
 
@@ -103,14 +102,13 @@ covers the M4 screw head. To take the calendar apart, peel it and print another.
    slightly ragged cut never shows.
 3. **The axle.** Drop the bearing into the floor pocket and the detent clip
    into its pocket in the wall. Push the printed barrel up through the floor
-   from below, set the wheel over it (the recess underneath sits over the
-   bearing), and drop the hub spacer over the barrel, flange down onto the
-   wheel.
+   from below and set the wheel over it, hub up (the recess underneath sits
+   over the bearing).
 4. **Close it.** Snap the top onto the base: its skirt clips over the wall on
-   a bead, and a key lines it up. Put the knob on the spacer with the M3 hole
+   a bead, and a key lines it up. Put the knob on the hub with the M3 hole
    over the wheel's. Run the M3 up from under the wheel first, then the M4 down
    from the top, holding the barrel with a flat screwdriver in the slot in its
-   head. The barrel tops out on a shoulder inside the spacer, so the M4 clamps
+   head. The barrel tops out on a shoulder inside the hub, so the M4 clamps
    only the parts that turn: tighten it firmly and the wheel still spins on the
    bearing.
 
