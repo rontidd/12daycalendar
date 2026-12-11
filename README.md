@@ -57,7 +57,7 @@ rather than a mesh.
 |---|---|---|---|
 | `base.step` | base | 172.0 × 165.0 × 12.6 mm | floor down |
 | `top_frame.step` | top frame — the picture frame over the paper, all windows | 173.4 × 167.8 × 5.4 mm | **face down**, skirt up |
-| `top_carrier.step` | top carrier — the flat disc the face paper is glued to | 158.3 × 158.3 × 1.0 mm | flat |
+| `top_carrier.step` | top carrier — the flat disc the face paper is glued to; "LABEL THIS SIDE" is sunk 0.4 mm into the face that takes the paper | 158.3 × 158.3 × 1.0 mm | flat, **marked face up** |
 | `wheel_hub.step` | wheel with its hub | 152.0 × 152.0 × 7.9 mm | flat, **recess down**, hub up |
 | `bezel_holy_family.step` | bezel over the Holy Family tab | 31.9 × 28.3 × 3.8 mm | **face down**, hooks up |
 | `bezel_epiphany.step` | bezel over the Epiphany tab | 23.6 × 23.9 × 3.8 mm | **face down**, hooks up |
@@ -91,8 +91,10 @@ covers the M4 screw head. To take the calendar apart, peel it and print another.
 **Putting it together.**
 
 1. **Labels.** Glue the base sheet into the base floor, its arrowhead on the
-   index line. Glue the face sheet onto the top carrier — glue side up with the
-   carrier's notch toward you, so the drive slot curves to the right. Glue the
+   index line. Glue the face sheet onto the side of the top carrier marked
+   LABEL THIS SIDE, with the carrier's notch toward you, so the drive slot
+   curves to the right. Glued to the other side, the slot runs the wrong way
+   and the dial stops short of Saturday. Glue the
    two tab labels into the wheel's tab recesses and snap a bezel over each: the
    hooks drop through the open slots either side of the tab and catch under the
    wheel.
