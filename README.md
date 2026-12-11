@@ -13,7 +13,7 @@ Turn the knob to that weekday and the wheel underneath slides two small plaques
 into place, covering the fixed feast that the Sunday feast displaces. Set it
 once in Advent and it is right for the whole season. It works in any year.
 
-Nine printed parts (two optional extras besides), one thrust bearing and two screws.
+Nine printed parts (two optional extras besides), one thrust bearing, a screw and a set screw.
 It fits a 180 mm bed. Nothing is molded into the plastic — every word and
 picture is on paper, held under a picture-frame top, so the labels are yours
 to replace. Print the inserts at 100% with scaling off, or they will not fit.
@@ -61,7 +61,7 @@ rather than a mesh.
 | `wheel_hub.step` | wheel with its hub | 152.0 × 152.0 × 7.9 mm | flat, **recess down**, hub up |
 | `bezel_holy_family.step` | bezel over the Holy Family tab | 31.9 × 28.3 × 3.8 mm | **face down**, hooks up |
 | `bezel_epiphany.step` | bezel over the Epiphany tab | 23.6 × 23.9 × 3.8 mm | **face down**, hooks up |
-| `knob.step` | knob — fluted side, flat top for its paper label | 43.7 × 43.0 × 7.0 mm | **top face down** |
+| `knob.step` | knob — fluted side, flat top for its paper label; the M3 pin hole runs right through | 43.7 × 43.0 × 7.0 mm | **top face down** |
 | `detent_clip.step` | detent clip | 9.4 × 29.0 × 6.4 mm | flat |
 | `chicago_barrel.step` | Chicago barrel, plain M4 pilot the bolt taps — the axle | 11.0 × 11.0 × 11.6 mm | **head down, 100% infill** |
 
@@ -73,7 +73,7 @@ rather than a mesh.
 | `knob_frame_optional.step` | a fluted sleeve pressed over the knob, 46.6 × 45.9 × 7.6 mm. Its rim hides the cut edges of the knob label; it pulls off again. **Print top face down.** |
 
 The knob's paper label (on the face sheet) is glued over the knob's top and
-covers the M4 screw head. To take the calendar apart, peel it and print another.
+covers the M4 screw head and the M3 set screw. To take the calendar apart, peel it and print another.
 
 **Hardware you buy, not print:**
 
@@ -81,12 +81,13 @@ covers the M4 screw head. To take the calendar apart, peel it and print another.
   ([Amazon](https://www.amazon.com/s?k=F8-14M+thrust+bearing+8x14x4))
 - 1 × M4 × 12 screw, button head or socket cap — down through the knob into the
   barrel ([Amazon](https://www.amazon.com/s?k=M4+x+12mm+button+head+socket+screw))
-- 1 × M3 × 12 **button head** screw (ISO 7380) — up through the wheel into the
-  knob, cutting its own thread in the knob's pilot hole
-  ([Amazon](https://www.amazon.com/s?k=M3+x+12mm+button+head+socket+screw)).
-  It has to be a button head: a socket cap head is 3 mm tall against the
-  button's 1.65, and under the wheel there is only room for the button.
-  Don't go shorter than 12 mm either — at 10 the M3 holds by 3 mm of thread.
+- 1 × M3 × 14 set screw (grub screw, cup or flat point) — down through the
+  knob into the wheel, the pin that makes the knob turn the wheel
+  ([Amazon](https://www.amazon.com/s?k=M3+x+14mm+set+screw)). Tap the knob's
+  pin hole M3 first, or let the set screw cut its own thread. Turned in flush
+  with the knob's top face, or up to 1 mm below it, it runs right through the
+  wheel and its tip stays clear of the base floor. An M3 × 12 barely reaches
+  the wheel; don't go shorter than 14.
 
 **Putting it together.**
 
@@ -108,9 +109,10 @@ covers the M4 screw head. To take the calendar apart, peel it and print another.
    over the bearing).
 4. **Close it.** Snap the top onto the base: its skirt clips over the wall on
    a bead, and a key lines it up. Put the knob on the hub with the M3 hole
-   over the wheel's. Run the M3 up from under the wheel first, then the M4 down
-   from the top, holding the barrel with a flat screwdriver in the slot in its
-   head. The barrel tops out on a shoulder inside the hub, so the M4 clamps
+   over the wheel's. Run the M4 down from the top, holding the barrel with a
+   flat screwdriver in the slot in its head, then turn the M3 set screw down
+   through the knob until it sits just below the knob's top face, its tip in
+   the wheel. Everything goes in from the top. The barrel tops out on a shoulder inside the hub, so the M4 clamps
    only the parts that turn: tighten it firmly and the wheel still spins on the
    bearing.
 
